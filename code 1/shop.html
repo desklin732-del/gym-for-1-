@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--  setup for the shop page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseFit Shop</title>
+    <link rel="stylesheet" href="shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with logo and navigation links -->
+    <header>
+        <a href="index.html" class="logo-container">
+            <div class="pulse-icon"></div>
+            <div class="logo-text">PULSEFIT</div>
+        </a>
+
+        <nav>
+            <div class="hamburger" id="hb-menu">☰</div>
+            <ul id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Membership & Shop</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+            </ul>
+        </nav>
+</header>
+<!-- shows gym gear items users can add to the cart -->
+<section class="section-padding">
+    <h2>GYM GEAR</h2>
+    <div class="box-row">
+    <div class="box">
+    <img src="https://m.media-amazon.com/images/I/61U1Rqj77HL._AC_UY1000_.jpg" alt="T Shirt" class="product-image">
+    <h3>T Shirt</h3>
+    <div class="price">£18.00</div>
+    <button class="btn-action" onclick="addToCart('T Shirt', 18, 'gear')">Add to Cart</button>
+    </div>
+    
+    <div class="box">
+    <img src="https://cdn.promoshop.hr/product/image/1640031/gym-mix-bottle-shaker.webp" alt="Pro Shaker" class="product-image">
+    <h3>Pro Shaker</h3>
+    <div class="price">£9.99</div>
+    <button class="btn-action" onclick="addToCart('Pro Shaker', 9.99, 'gear')">Add to Cart</button>
+    </div>
+
+    <div class="box">
+    <img src="https://www.beforethehighstreet.com/cdn/shop/files/TrekPro-All-In-One-TravelGym-Duffle-Bag-streetwear-techwear-6.webp?v=1727362647&width=1920" alt="Duffle Bag" class="product-image">
+    <h3>Duffle Bag</h3>
+    <div class="price">£35.00</div>
+    <button class="btn-action" onclick="addToCart('Duffle Bag', 35, 'gear')">Add to Cart</button>
+    </div>
+    <div class="box">
+        <img src="https://gymsets.co.uk/cdn/shop/files/Progressive_Resistance_Band_Kit_With_Durable_Full-Body_Training_12.jpg?v=1771589144&width=1445" alt="Resistance Bands" class="product-image">
+        <h3>Resistance Bands</h3>
+        <div class="price">£12.50</div>
+        <button class="btn-action" onclick="addToCart('Resistance Bands', 12.50, 'gear')">Add to Cart</button>
+        </div>
+        
+        <div class="box">
+        
+        <img src="https://m.media-amazon.com/images/I/71bFmwh6RzL._AC_UF894,1000_QL80_.jpg" alt="Weightlifting Gloves" class="product-image">
+        <h3>Weightlifting Gloves</h3>
+        <div class="price">£14.99</div>
+        <button class="btn-action" onclick="addToCart('Weightlifting Gloves', 14.99, 'gear')">Add to Cart</button>
+            </div>
+
+    <div class="box">
+    <img src="https://m.media-amazon.com/images/I/61ug+ajMoZL.jpg" alt="Gym Towel" class="product-image">
+    <h3>Gym Towel</h3>
+    <div class="price">£8.00</div>
+    <button class="btn-action" onclick="addToCart('Gym Towel', 8, 'gear')">Add to Cart</button>
+    </div>
+
+    <div class="box">
+        
+        
+    <img src="https://cdn.speedsize.com/c26ae41d-8110-47fd-98be-9b0653177b17/https://www.gorillawear.com/resize/9911390000-non-padded-lifting-straps-05_2563761964695.jpg/750/750/True/non-padded-lifting-straps-details.jpg/mxw_1200,f_auto" alt="Gym Straps" class="product-image">
+                <h3>Gym Straps</h3>
+                <div class="price">£11.99</div>
+                <button class="btn-action" onclick="addToCart('Gym Straps', 11.99, 'gear')">Add to Cart</button>
+            </div>
+
+            <div class="box">
+                <img src="https://contents.mediadecathlon.com/p2568401/k$095d4e977e83998ef2ffcaf50953b94b/picture.jpg" alt="Jump Rope" class="product-image">
+                <h3>Jump Rope</h3>
+                <div class="price">£10.50</div>
+                <button class="btn-action" onclick="addToCart('Jump Rope', 10.50, 'gear')">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership information users can add a plan to the cart -->
+    <section class="section-padding dark-section" id="membership-section">
+        <h2>MEMBERSHIP PLANS</h2>
+        <div class="box-row">
+            <div class="box">
+                <h3>BASIC</h3>
+                <div class="price">£15/ Month</div>
+                <button class="btn-action" onclick="addToCart('Basic Membership', 15, 'membership')">Select Plan</button>
+            </div>
+
+            <div class="box">
+                <h3>PREMIUM</h3>
+                <div class="price">£25/ Month</div>
+                <button class="btn-action" onclick="addToCart('Premium Membership', 25, 'membership')">Select Plan</button>
+            </div>
+
+            <div class="box">
+                <h3>STUDENT</h3>
+                <div class="price">£12/ Month</div>
+                <button class="btn-action" onclick="addToCart('Student Membership', 12, 'membership')">Select Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <!--  shows store benefits -->
+    <section class="badge-row">
+        <div class="badge-box">
+            <i class="fas fa-truck"></i>
+            <p>FREE DELIVERY</p>
+        </div>
+
+        <div class="badge-box">
+            <i class="fas fa-lock"></i>
+            <p>SECURE PAYMENT</p>
+        </div>
+
+        <div class="badge-box">
+            <i class="fas fa-undo"></i>
+            <p>30 DAY RETURNS</p>
+        </div>
+
+        <div class="badge-box">
+            <i class="fas fa-headset"></i>
+            <p>24/7 SUPPORT</p>
+        </div>
+    </section>
+
+    <!-- Footer with site information and imageuse note -->
+    <footer>
+        <div class="footer-row">
+            <div class="footer-box">
+                <h4>PULSEFIT</h4>
+                <p>24/7 Access, Modern Gear, Strong Community.</p>
+            </div>
+
+    <div class="footer-box">
+     <h4>QUICK LINKS</h4>
+     <p><a href="index.html">Home</a></p>
+     <p><a href="shop.html">Shop</a></p>
+     <p><a href="cart.html">Cart</a></p>
+     <p><a href="about.html">About & Contact</a></p>
+            </div>
+
+            <div class="footer-box">
+                <h4>CONTACT</h4>
+                <p>01234 567890</p>
+                <p>info@pulsefit.com</p>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            <p>Image notice: The images used on this website are included for educational purposes only. They are used to help show layout, design, and front-end practice in this project.</p>
+        </div>
+    </footer>
+
+    <!-- This helps controls the shop cart actions and mobile menu -->
+    <script src="shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,181 @@
+/* Main shop page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+}
+
+/* Header area styling */
+header {
+    background: black;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #39FF14;
+}
+
+/* Logo styling */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.pulse-icon {
+    width: 40px;
+    height: 40px;
+    background: #39FF14;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color:green;
+}
+
+/* Navigation styling */
+nav {
+    position: relative;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #39FF14;
+}
+
+/* Mobile menu button */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    color: #39FF14;
+    cursor: pointer;
+}
+
+/* Shared section spacing */
+.section-padding {
+    padding: 50px 10%;
+}
+
+.dark-section {
+    background: #0a0a0a;
+}
+
+h2 {
+    text-align: center;
+    color: #39FF14;
+}
+
+/* Rows that hold cards */
+.box-row,
+.badge-row,
+.footer-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Card styling used for products, badges, and footer blocks */
+.box,
+.badge-box,
+.footer-box {
+    background: #1e1e1e;
+    padding: 20px;
+    border: 1px solid #333;
+    flex: 1;
+    min-width: 220px;
+    text-align: center;
+}
+
+/* Product image styling */
+.product-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 1px solid #333;
+}
+
+.price {
+    color: #39FF14;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn-action {
+    background: #39FF14;
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-action:hover {
+    background: white;
+}
+
+.badge-box i {
+    color: #39FF14;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Footer styling */
+footer {
+    background: black;
+    padding: 40px 10%;
+    margin-top: 40px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-note {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    text-align: center;
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+/* Mobile layout changes */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        right: 0;
+        top: 40px;
+        width: 220px;
+        background: black;
+        border: 1px solid #39FF14;
+        padding: 20px;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+}

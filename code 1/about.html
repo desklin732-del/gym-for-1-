@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic page setup for the About page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseFit About</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with logo and navigation -->
+    <header>
+        <a href="index.html" class="logo-container">
+            <div class="pulse-icon"></div>
+            <div class="logo-text">PULSEFIT</div>
+        </a>
+
+        <nav>
+            <div class="hamburger" id="hb-menu">☰</div>
+            <ul id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Membership & Shop</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About text section -->
+    <section class="section-padding">
+        <div class="top-row">
+            <div class="box about-text-box">
+                <h2>ABOUT PULSEFIT</h2>
+                <p>
+                    PulseFit is a hardworking gym built for people who want to train seriously and improve every day.
+                    We believe fitness should be open to everyone, whether you are a beginner, a student, or someone
+                    who has been training for years.
+                </p>
+                <p>
+                    Our gym gives members a strong place to work on strength, fitness and confidence. We have modern
+                    equipment, flexible membership plans and a motivating space where people can push themselves and
+                    reach their goals.
+                </p>
+                <p>
+                    At PulseFit, we care about discipline, consistency and community. We want our members to feel
+                    supported while working hard, staying healthy and becoming the best version of themselves.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gym gallery section -->
+    <section class="section-padding">
+        <div class="box">
+            <h2>OUR GYM</h2>
+            <div class="gym-grid">
+                <img src="https://diamondgym.pro/wp-content/uploads/2025/10/Tour104.webp" alt="Gym image 1" class="gym-box">
+                <img src="https://diamondgym.pro/wp-content/uploads/2025/10/Tour105.webp" alt="Gym image 2" class="gym-box">
+                <img src="https://www.diamondfitnesspro.com/wp-content/uploads/2022/07/Evexia-5-1024x819.jpg" alt="Gym image 3" class="gym-box">
+                <img src="https://www.cruisedeckplans.com/DP/deckpictures/121/org/DiaSun-90245-1569171590.jpg" alt="Gym image 4" class="gym-box">
+                <img src="https://api.bruce.app/v55/image/fl_progressive/jwzqauuuqas2llpmonin" alt="Gym image 5" class="gym-box">
+                <img src="https://i.ytimg.com/vi/gIoeqamTdSM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDecyB1rtxoHibO234kW-fx1T1i2g" alt="Gym image 6" class="gym-box">
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews section -->
+    <section class="section-padding">
+        <h2>WHAT OUR MEMBERS SAY</h2>
+        <div class="review-grid">
+            <div class="review-box">
+                <div class="circle"></div>
+                <div>
+                    <h4>OLIVIA R.</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"The best gym I've ever been to."</p>
+                </div>
+            </div>
+
+            <div class="review-box">
+                <div class="circle"></div>
+                <div>
+                    <h4>JACK M.</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Great facilities and classes."</p>
+                </div>
+            </div>
+
+            <div class="review-box">
+                <div class="circle"></div>
+                <div>
+                    <h4>EMILY S.</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Love the community vibes."</p>
+                </div>
+            </div>
+
+            <div class="review-box">
+                <div class="circle"></div>
+                <div>
+                    <h4>DANIEL P.</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Amazing equipment and a great atmosphere to train in."</p>
+                </div>
+            </div>
+
+            <div class="review-box">
+                <div class="circle"></div>
+                <div>
+                    <h4>SOPHIE L.</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Friendly staff, clean gym and very good membership prices."</p>
+                </div>
+            </div>
+
+            <div class="review-box">
+                <div class="circle"></div>
+                <div>
+                    <h4>RYAN T.</h4>
+                    <p class="stars">★★★★★</p>
+                    <p>"Perfect place to work hard and stay focused on fitness goals."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact section with a basic contact form -->
+    <section class="section-padding">
+        <h2>GET IN TOUCH</h2>
+        <div class="contact-row">
+            <div class="box">
+                <input type="text" id="full-name" placeholder="Full Name">
+                <input type="email" id="email-address" placeholder="Email Address">
+                <textarea id="your-message" placeholder="Your Message"></textarea>
+                <button class="btn-action" onclick="sendMessage()">SEND MESSAGE</button>
+                <p id="message-status"></p>
+            </div>
+
+            <div class="box">
+                <p><i class="fas fa-phone"></i> 01234 567890</p>
+                <p><i class="fas fa-envelope"></i> info@pulsefit.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Fitness Lane, London, UK</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with site details and image-use note -->
+    <footer>
+        <div class="footer-row">
+            <div class="footer-box">
+                <h4>PULSEFIT</h4>
+                <p>24/7 Access, Modern Gear, Strong Community.</p>
+            </div>
+
+            <div class="footer-box">
+                <h4>QUICK LINKS</h4>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="shop.html">Shop</a></p>
+                <p><a href="cart.html">Cart</a></p>
+                <p><a href="about.html">About & Contact</a></p>
+            </div>
+
+            <div class="footer-box">
+                <h4>CONTACT</h4>
+                <p>01234 567890</p>
+                <p>info@pulsefit.com</p>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            <p>Image notice: The images used on this website are included for educational purposes only. They are used to help show layout, design, and front-end practice in this project.</p>
+        </div>
+    </footer>
+
+    <!-- This script manages the contact form, cart count, and mobile menu -->
+    <script src="about.js"></script>
+</body>
+</html>

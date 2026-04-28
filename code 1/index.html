@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--  character set, mobile view, page title, and stylesheets -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseFit Home</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- shows the site logo and the main navigation menu -->
+    <header>
+        <a href="index.html" class="logo-container">
+            <div class="pulse-icon"></div>
+            <div class="logo-text">PULSEFIT</div>
+        </a>
+
+ <nav>
+    <!-- Hamburger icon is used to open the menu on smaller screens -->
+    <div class="hamburger" id="hb-menu">☰</div>
+    <ul id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Membership & Shop</a></li>
+    <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+    <li><a href="about.html">About & Contact</a></li>
+    </ul>
+    </nav>
+ 
+</header>
+ <!--  main welcome area with image, heading, and call-to-action button -->
+ <section class="hero">
+    <div class="hero-box">
+    <div class="hero-image-box">
+        <img src="https://i.ytimg.com/vi/QpgE-00Aji4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC2qdxd2SD5ZJPlbVDYveaRzU1lIA" alt="Gym team" class="hero-image">
+        
+        
+
+        <div class="hero-text">
+        <h1>TRANSFORM YOUR FITNESS WITH PULSEFIT</h1>
+        <p>Affordable. Flexible. 24/7 Access.</p>
+        <a href="shop.html#membership-section" class="btn-action">JOIN THE CLUB</a>
+        </div>
+           
+          </div>
+        </div>
+</section>
+<!-- : highlights key gym benefits -->
+<section class="section-padding">
+    <h2>OUR FEATURES</h2>
+    <div class="box-row">
+    <div class="box">
+    <h3>24/7 ACCESS</h3>
+    <p>Train anytime on your own schedule.</p>
+    </div>
+    
+
+    <div class="box">
+        <h3>MODERN EQUIPMENT</h3>
+        <p>High quality gear maintained daily.</p>
+            </div>
+
+            <div class="box">
+                <h3>FREE CLASSES</h3>
+                <p>Included with all membership plans.</p>
+            </div>
+        </div>
+</section>
+<!--  clicking a review takes the user to the About page -->
+<section class="section-padding dark-section">
+    <h2>WHAT OUR MEMBERS SAY</h2>
+    <div class="review-row">
+    <div class="review-box" onclick="goAbout()">
+    <div class="circle"></div>
+    <div>
+        <h4>OLIVIA R.</h4>
+        <p class="stars">★★★★★</p>
+        <p>"The best gym I've ever been to."</p>
+        </div>
+        
+        </div>
+        <div class="review-box" onclick="goAbout()">
+        <div class="circle"></div>
+        <div>
+        <h4>JACK M.</h4>
+        <p class="stars">★★★★★</p>
+        <p>"Great facilities and loads of classes."</p>
+        </div>
+        
+        </div>
+
+        <div class="review-box" onclick="goAbout()">4
+        <div class="circle"></div>
+        <div>
+        <h4>EMILY S.</h4>
+        <p class="stars">★★★★★</p>
+        <p>"Love the community vibes."</p>
+        </div>
+        </div>
+        </div>
+
+</section>
+<!--  quick links to membership plans -->
+<section class="section-padding">
+    <h2>MEMBERSHIP PLANS</h2>
+    <div class="box-row">
+    <div class="box">
+    <h3>BASIC</h3>
+    <div class="price">£15/ Month</div>
+    <a href="shop.html#membership-section" class="btn-action">Join Now</a>
+    </div>
+
+    <div class="box">
+    <h3>PREMIUM</h3>
+    <div class="price">£25/ Month</div>
+    <a href="shop.html#membership-section" class="btn-action">Join Now</a>
+    </div>
+
+    <div class="box">
+    <h3>STUDENT</h3>
+    <div class="price">£12/ Month</div>
+    <a href="shop.html#membership-section" class="btn-action">Join Now</a>
+    </div>
+    </div>
+   
+</section>
+<!-- Footer: contains quick links, contact details, and an image-use note -->
+<footer>
+<div class="footer-row">
+    <div class="footer-box">
+    <h4>PULSEFIT</h4>
+    <p>24/7 Access, Modern Gear, Strong Community.</p>
+    </div>
+
+    <div class="footer-box">
+    <h4>QUICK LINKS</h4>
+    <p><a href="index.html">Home</a></p>
+    <p><a href="shop.html">Shop</a></p>
+    <p><a href="cart.html">Cart</a></p>
+    <p><a href="about.html">About & Contact</a></p>
+    </div>
+
+    <div class="footer-box">
+    <h4>CONTACT</h4>
+    <p>01234 567890</p>
+    <p>info@pulsefit.com</p>
+    </div>
+    </div>
+
+    <div class="footer-note">
+    <p>Image notice: The images used on this website are included for educational purposes only. They are used to help show layout, design, and front-end practice in this project.</p>
+    </div>
+</footer>
+<!-- This hepls adds the menu toggle and updates the cart count -->
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic page setup for the cart page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseFit Cart</title>
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with logo and navigation -->
+    <header>
+        <a href="index.html" class="logo-container">
+            <div class="pulse-icon"></div>
+            <div class="logo-text">PULSEFIT</div>
+        </a>
+
+        <nav>
+            <div class="hamburger" id="hb-menu">☰</div>
+            <ul id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Membership & Shop</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                <li><a href="about.html">About & Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main cart area left side shows items, right side shows the summary -->
+    <main class="cart-container">
+        <section class="cart-left">
+            <h2>YOUR CART</h2>
+            <div id="cart-content"></div>
+            <a href="shop.html" class="btn-link">← CONTINUE SHOPPING</a>
+        </section>
+
+        <aside class="cart-right">
+            <h3>ORDER SUMMARY</h3>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="summary-subtotal">£0.00</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <span id="summary-delivery">£0.00</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Discount</span>
+                <span id="summary-discount">-£0.00</span>
+            </div>
+
+            <div class="summary-row total-row">
+                <span>TOTAL</span>
+                <span id="summary-total">£0.00</span>
+            </div>
+
+            <button class="btn-action" onclick="completePurchase()">CHECKOUT</button>
+            <p id="purchase-message"></p>
+        </aside>
+    </main>
+
+    <!--  highlights checkout benefits -->
+    <section class="badge-row">
+        <div class="badge-box">
+            <i class="fas fa-credit-card"></i>
+            <p>SECURE PAYMENT</p>
+        </div>
+
+        <div class="badge-box">
+            <i class="fas fa-truck"></i>
+            <p>FAST DELIVERY</p>
+        </div>
+
+        <div class="badge-box">
+            <i class="fas fa-undo"></i>
+            <p>EASY RETURNS</p>
+        </div>
+
+        <div class="badge-box">
+            <i class="fas fa-headset"></i>
+            <p>24/7 SUPPORT</p>
+        </div>
+    </section>
+
+    <!-- Footer with contact details and image-use note -->
+    <footer>
+        <div class="footer-row">
+            <div class="footer-box">
+                <h4>PULSEFIT</h4>
+                <p>24/7 Access, Modern Gear, Strong Community.</p>
+            </div>
+
+            <div class="footer-box">
+                <h4>QUICK LINKS</h4>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="shop.html">Shop</a></p>
+                <p><a href="cart.html">Cart</a></p>
+                <p><a href="about.html">About & Contact</a></p>
+            </div>
+
+            <div class="footer-box">
+                <h4>CONTACT</h4>
+                <p>01234 567890</p>
+                <p>info@pulsefit.com</p>
+            </div>
+        </div>
+
+        <div class="footer-note">
+            <p>Image notice: The images used on this website are included for educational purposes only. They are used to help show layout, design, and front-end practice in this project.</p>
+        </div>
+    </footer>
+
+    <!-- This handles cart display, totals, and item updates -->
+    <script src="cart.js"></script>
+</body>
+</html>
